@@ -70,7 +70,7 @@ During the project, network connectivity, IP addressing, DHCP, routing and NAT c
 
 [Download Cisco Packet Tracer Lab](./Enterprise-Multi-AS-Network.pkt.pkt?raw=1)
 
-[Download Project Report (PDF)](./Documentation/Enterprise-Multi-AS-Network-Report.pdf?raw=1)
+[Download Cisco Packet Tracer Lab](https://github.com/michaelpebawy/enterprise-multi-as-network/raw/refs/heads/main/Enterprise-Multi-AS-Network.pkt.pkt)
 
 ## Learning Outcomes
 
