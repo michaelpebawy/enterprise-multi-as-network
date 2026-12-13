@@ -70,6 +70,8 @@ During the project, network connectivity, IP addressing, DHCP, routing and NAT c
 
 [Download Cisco Packet Tracer Lab](./Enterprise-Multi-AS-Network.pkt.pkt?raw=1)
 
+[Download Project Report (PDF)](./Documentation/Enterprise-Multi-AS-Network-Report.pdf?raw=1)
+
 ## Learning Outcomes
 
 This project provided practical experience in multi-AS network design, routing protocols, NAT configuration, network security and troubleshooting.
