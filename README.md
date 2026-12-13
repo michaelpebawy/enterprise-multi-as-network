@@ -66,9 +66,10 @@ During the project, network connectivity, IP addressing, DHCP, routing and NAT c
 - Cisco Packet Tracer
 - Cisco IOS Command Line Interface
 
+
 ## Project Files
 
-- `Enterprise-Multi-AS-Network.pkt` – Cisco Packet Tracer project file.
+- [Download Cisco Packet Tracer Lab](./Enterprise-Multi-AS-Network.pkt)
 
 ## Learning Outcomes
 
