@@ -68,7 +68,7 @@ During the project, network connectivity, IP addressing, DHCP, routing and NAT c
 
 ## Project Files
 
-- [Download Cisco Packet Tracer Lab](./Enterprise-Multi-AS-Network.pkt.pkt)
+[Download Cisco Packet Tracer Lab](./Enterprise-Multi-AS-Network.pkt.pkt?raw=1)
 
 ## Learning Outcomes
 
